@@ -1,0 +1,6 @@
+{
+  "name": "ChitraCut Studio",
+  "description": "Batch narrative video assembly studio that syncs numbered images, voiceovers, transitions, Ken Burns motion, atmospheric elements, and Bengali captions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
